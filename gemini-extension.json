@@ -1,0 +1,11 @@
+{
+  "name": "tingdao",
+  "version": "1.0.0",
+  "description": "Chinese Christian sermon catalog, Scripture-indexed transcripts, quotes & study notes via MCP.",
+  "mcpServers": {
+    "tingdao": {
+      "httpUrl": "https://tingdao-sync.joshlabs.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

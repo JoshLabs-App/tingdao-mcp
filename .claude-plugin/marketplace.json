@@ -1,0 +1,17 @@
+{
+  "name": "tingdao",
+  "owner": {
+    "name": "JoshLabs",
+    "email": "hello@cabinetx.app"
+  },
+  "plugins": [
+    {
+      "name": "tingdao",
+      "source": "./claude-cloud",
+      "description": "Chinese Christian sermon catalog, Scripture-indexed transcripts, quotes & study notes via MCP."
+    }
+  ],
+  "metadata": {
+    "description": "Official TingDao remote Cloud MCP integration."
+  }
+}

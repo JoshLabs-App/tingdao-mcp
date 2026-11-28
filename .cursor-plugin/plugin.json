@@ -1,0 +1,20 @@
+{
+  "name": "tingdao",
+  "version": "1.0.0",
+  "description": "Chinese Christian sermon catalog, Scripture-indexed transcripts, quotes & study notes via MCP.",
+  "author": {
+    "name": "JoshLabs",
+    "email": "hello@cabinetx.app",
+    "url": "https://tingdao-sync.joshlabs.app"
+  },
+  "homepage": "https://tingdao-sync.joshlabs.app",
+  "license": "MIT",
+  "keywords": [
+    "sermons",
+    "bible",
+    "audio",
+    "transcripts",
+    "mcp"
+  ],
+  "logo": "assets/icon.png"
+}

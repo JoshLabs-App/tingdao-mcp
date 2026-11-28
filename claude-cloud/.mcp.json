@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tingdao": {
+      "type": "http",
+      "url": "https://tingdao-sync.joshlabs.app/mcp"
+    }
+  }
+}
